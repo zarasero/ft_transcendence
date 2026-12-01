@@ -1,0 +1,80 @@
+.game-area{
+    position: fixed;
+    inset: 0;
+
+    display: flex;
+    flex-direction:column;
+    align-items: center;
+    justify-content: center;
+
+    z-index: 99;
+    background: radial-gradient(circle at center, #0b1c2d, #050a14 70%);
+}
+
+.game-viewport {
+    width: min(90vw, 1100px);
+    height: min(75vw, 650px);
+}
+
+.pong-canvas {
+    display: block;
+    width: 100%;
+    height: 100%;
+
+    border-radius: 12px;
+    box-shadow:
+        0 0 30px rgba(168, 85, 247, 0.4),
+        inset 0 0 20px rgba(0, 0, 0, 0.8);
+    background: yellow;
+    font-family: "Chakra_bold";
+}
+
+.game-placeholder{
+    width: min(90vw, 1100px);
+    height: min(75vw, 650px);
+
+    border: 3px solid rgba(100, 180, 255, 0.6);
+    border-radius: 12px;
+    
+    display: flex;
+    flex-direction:column;
+    align-items: center;
+    justify-content: center;
+    
+    box-shadow: 0 0 30px rgba(100, 180, 255, 0.35),
+    inset 0 0 80px rgba(100, 180, 255, 0.1);
+}
+
+.game-placeholder-text{
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: rgba(255, 255, 255, 0.9);
+    font-family: "Chakra_bold", sans-serif;
+    text-shadow: 0 0 10px rgba(100, 180, 255, 0.5);
+}
+
+.game-placeholder-hint{
+    font-size: 0.9rem;
+    color: rgba(100, 180, 255, 0.6);
+    margin-top: 0.5rem;
+}
+
+.game-exit-btn{
+    margin-top: 1rem;
+    padding: 0.8rem 2rem;
+    background: rgba(200, 50, 50, 0.8);
+    border: 1px solid rgba(100, 180, 255, 0.4);
+    border-radius: 8px;
+    color: white;
+    font-size: 1rem;
+    font-weight: 600;
+    font-family: "Chakra_bold", sans-serif;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.game-exit-btn:hover{
+    background: rgba(270, 70, 70, 0.9);
+    border-color: rgba(255, 120, 120, 0.6);
+    transform: translateY(-2px);
+}

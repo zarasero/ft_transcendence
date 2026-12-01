@@ -1,0 +1,211 @@
+.settings-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.65);
+    backdrop-filter: blur(6px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 2000; 
+}
+
+.settings-modal {
+    background: rgba(20, 20, 20, 0.9);
+    border-radius: 16px;
+    padding: 2rem;
+    width: clamp(22rem, 35vw, 26rem);
+    max-width: 90vw;
+    color: white;
+    position: relative;
+    box-shadow: 0 0 40px rgba(0, 0, 0, 0.8);
+}
+
+.settings-modal h3 {
+    margin-top: 0;
+    margin-bottom: 1.5rem;
+    text-align: center;
+    font-size: clamp(1.8rem, 3.3rem, 7rem);
+    overflow-wrap: break-word;
+    word-break: keep-all;
+    hyphens: none;
+}
+
+.settings-btn {
+    width: 100%;
+    margin-top: 0.1rem;
+    border-radius: 12px;
+    border: none;
+    background: #685fcc;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    font-family: "Chakra_bold", sans-serif;
+}
+
+.settings-btn.register {
+    background: #1a1a1a;
+    transition: border-color 0.25s;
+}
+
+.settings-btn.register:hover {
+    background: #685fcc;
+}
+
+.settingsBtn.danger {
+    background: #c0392b;
+}
+
+.settings-btn:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+    pointer-events: none;
+}
+
+.qr-code {
+    width: 100%;
+    margin: 1rem 0; 
+    border-radius: 8px;
+}
+
+.settings-modal input {
+    width: 100%;
+    padding: 0.75rem;
+    /* margin-top: 0.5rem; */
+    border-radius: 8px;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    background: rgba(255, 255, 255, 0.1);
+    color: white;
+    font-size: 1rem;
+    text-align: center;
+    letter-spacing: 0.2rem;
+}
+
+.settings-modal input:focus {
+    outline: none;
+    border-color: #4caf50;
+    background: rgba(255, 255, 255, 0.15);
+}
+
+.settings-modal input::placeholder {
+    color: rgba(255, 255, 255, 0.5);
+}
+
+.settings-modal input:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+    background: rgba(255, 255, 255, 0.05);
+}
+
+.error-text {
+    color: #e74c3c;
+    font-size: 0.9rem;
+    margin-top: 0.5rem;
+    text-align: center;
+}
+
+.avatarSection {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+    margin-bottom: 1rem;
+}
+
+.current-avatar {
+    width: 96px;
+    height: 96px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid white;
+    margin-bottom: 1rem;
+}
+
+.avatar-choices {
+    display: flex;
+    gap: 1rem;
+}
+
+.avatar-choice {
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    object-fit: cover;
+    cursor: pointer; 
+    border: 2px solid rgba(255, 255, 255, 0.5);
+    transition: all 0.3s ease;
+}
+
+.avatar-choice:hover {
+    border-color: white;
+    transform: scale(1.1);
+}
+
+.avatar-choice.upload {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(255, 255, 255, 0.1);
+    color: white;
+    font-size: 24px;
+    border: 2px dashed rgba(255, 255, 255, 0.5);
+}
+
+.avatar-choice.upload:hover {
+    background: rgba(255, 255, 255, 0.2);
+    border-color: white;
+}
+
+.display-name-section {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+}
+
+.display-name-section label {
+    font-size: 0.9rem;
+    color: rgba(255, 255, 255, 0.8);
+    margin-bottom: 0.25rem;
+    font-family: "Chakra", sans-serif;
+}
+
+.display-name-section input::placeholder {
+    font-family: "Chakra", sans-serif;
+    font-size: 0.85rem;
+    color: rgba(255, 255, 255, 0.6);
+    opacity: 1;
+}
+
+.display-name-section input {
+    width: 100%;
+    padding: 0.75rem;
+    border-radius: 8px;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    background: rgba(255, 255, 255, 0.1);
+    color: white;
+    font-size: 1rem;
+    text-align: left;
+    font-family: "Chakra_bold", sans-serif;
+}
+
+.display-name-section input:focus {
+    outline: none;
+    border-color: #4caf50;
+    background: rgba(255, 255, 255, 0.15);
+    font-family: "Chakra_bold", sans-serif;
+}
+
+.display-name-section input:focus::placeholder {
+    color: rgba(255, 255, 255, 0.4);
+}
+
+.display-name-section input:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+    background: rgba(255, 255, 255, 0.05);
+}
+
+.display-name-section input:disabled::placeholder {
+    opacity: 0.7;
+}
